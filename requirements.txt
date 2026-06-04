@@ -1,0 +1,39 @@
+# ── Core data ─────────────────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy<2.0.0
+pyarrow>=12.0.0
+scipy>=1.11.0
+statsmodels>=0.14.0
+
+# ── GEO data download (Python — no R required) ────────────────────────────────
+GEOparse>=2.0.3
+requests>=2.28.0
+
+# ── Batch correction ──────────────────────────────────────────────────────────
+pyComBat>=0.3.5
+
+# ── Machine learning ──────────────────────────────────────────────────────────
+scikit-learn>=1.3.0
+xgboost>=2.0.0,<3.0  # SHAP TreeExplainer incompatible with xgboost 3.x
+lightgbm>=4.0.0
+imbalanced-learn>=0.11.0    # SMOTE
+
+# ── Mechanistic modelling (Phase 2) ───────────────────────────────────────────
+# scipy already included (odeint for ODE solving)
+filterpy>=1.4.5             # Extended Kalman Filter for feedback loop
+
+# ── Interpretability ──────────────────────────────────────────────────────────
+shap>=0.44.0
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.17.0
+
+# ── Dashboard (Phase 5) ───────────────────────────────────────────────────────
+streamlit>=1.28.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+joblib>=1.3.0
+pyyaml>=6.0
+tqdm>=4.65.0

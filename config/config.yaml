@@ -1,0 +1,38 @@
+project:
+  name: TNBC-DT
+  seed: 42
+  version: "1.0"
+
+datasets:
+  # Both datasets use GPL96 (Affymetrix U133A) — same platform, clean probe alignment
+  # GSE20271: 178 ER-neg patients, pCR in characteristics_ch1
+  # GSE20194: 278 mixed breast cancer, clinical data in MDACC_Sample_Info.xls.gz
+  geo_ids:
+    - GSE20271
+    - GSE20194
+  raw_dir: data/raw
+  processed_dir: data/processed
+  # Use pre-extracted CSV from old/ folder (no GEO download)
+  use_legacy: true
+  legacy_dir: data/legacy
+
+preprocessing:
+  log2_threshold: 100
+  n_top_variable_genes: 5000
+  min_samples_per_dataset: 10
+
+feature_selection:
+  ttest_fdr: 0.05
+  rfe_n_features: 500
+  lasso_max_iter: 5000
+  final_n_genes: 100
+
+models:
+  n_splits: 5
+  n_bootstrap: 100
+  test_size: 0.20
+
+known_biology:
+  proliferation_genes: [MKI67, TOP2A, CCNB1, ANLN, BUB1B, MCM6, CDT1]
+  dna_repair_genes:    [BRCA1, BRCA2, RAD51]
+  immune_genes:        [STAT1, STAT3, CD8A, FOXC1]

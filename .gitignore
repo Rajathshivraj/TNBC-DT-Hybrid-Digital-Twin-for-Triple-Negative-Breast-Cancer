@@ -1,0 +1,69 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+# TNBC-DT — keep the repo small; regenerate data/outputs locally (see README)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# --- Python ---
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Legacy archive (not part of main pipeline) ---
+old/
+
+# --- Data: raw downloads & large legacy extracts (regenerate / copy locally) ---
+data/raw/
+data/legacy/
+
+# Large columnar stores (regenerate with run_phase1 / run_phase2)
+data/processed/*.parquet
+
+# --- Generated outputs (regenerate with run_phase3 / run_phase4) ---
+outputs/results/*.pkl
+outputs/results/*.npz
+outputs/figures/*
+!outputs/figures/.gitkeep
+outputs/*.log
+outputs/phase*.log
+
+# Optional: ignore all of outputs/ (uncomment if you want zero generated files tracked)
+# outputs/
+# !outputs/.gitkeep
+# !outputs/RESEARCH_OUTPUTS.md
+
+# --- Logs & local debug ---
+*.log
+debug_output.txt
+
+# --- Cursor (local AI plans — optional: remove next line to track plans) ---
+.cursor/
