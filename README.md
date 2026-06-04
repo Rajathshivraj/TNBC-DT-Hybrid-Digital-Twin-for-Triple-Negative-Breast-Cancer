@@ -8,7 +8,7 @@
 
 ---
 
-[![Paper](https://img.shields.io/badge/Paper-CVIP%202026-blue?style=flat-square&logo=arxiv)](paper/TNBC_DT_CVIP2026.pdf)
+[![Paper]([https://img.shields.io/badge/Paper-CVIP%202026-blue?style=flat-square&logo=arxiv](https://drive.google.com/file/d/10oChpjBe7GaU8EVrBeWG9N8yrHbIQS2P/view?usp=sharing))](paper/TNBC_DT_CVIP2026.pdf)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Status](https://img.shields.io/badge/Status-Under%20Review-orange?style=flat-square)]()
